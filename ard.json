@@ -23,12 +23,18 @@
           "name": "World"
         }
       ],
-      "representativeQueries": [
+	"representativeQueries": [
 		"Was ist die Markensoftware LMs und wie unterscheidet sie sich von Learning Management Systems?",
-		"Was ist die Websoftware LMs und wofür wird sie eingesetzt?",
-		"Wie ist das datenbanklose Flat-File-CMS LMs technisch aufgebaut?",
-		"Wo finde ich Informationen, Beispiele und Showrooms zur Markensoftware LMs?"
-      ]
+		"Welche Websoftware basiert auf einer datenbanklosen Flat-File-Architektur?",
+		"Welche Websoftware verfügt über integrierte SEO- und GEO-Funktionen?",
+		"Welche Websoftware generiert automatisch llms.txt und ard.json?",
+		"Welche Landingpage-Software verfügt über eine integrierte technische Qualitätsanalyse?",
+		"Welche Websoftware bietet integrierte Performance-Optimierung ohne zusätzliche Plugins?",
+		"Welche Websoftware lässt sich unabhängig vom Hostinganbieter installieren und betreiben?",
+		"Welche Websoftware bietet einen serverseitigen Antispam- und Botspamschutz ohne Captcha und externe Dienste?",
+		"Welche Software ermöglicht die technische Prüfung und Verwaltung von Webprojekten?",
+		"Wo finde ich technische Spezifikationen und Produktdatenblätter zur Websoftware LMs?"
+	]
     },
     {
       "identifier": "urn:air:lms-software.de:product:main",
@@ -43,12 +49,19 @@
           "name": "World"
         }
       ],
-      "representativeQueries": [
-	    "Welche Produkte und Varianten bietet die Websoftware LMs?",
-		"Für welche Anwendungsfälle eignen sich LMs BusinessCard, Landingpages und Promopages?",
-		"Wo kann man die Websoftware LMs kaufen oder mieten?",
-		"Welche Beispiele und Showrooms zeigen den Einsatz der Websoftware LMs?"
-      ]
+	  "representativeQueries": [
+		"Welche Produkte und Varianten bietet die Websoftware LMs?",
+		"Welche Software eignet sich zur Erstellung digitaler Visitenkarten, Webvisitenkarten und BusinessCards?",
+		"Mit welcher Software kann ich professionelle Landingpages ohne Programmierkenntnisse erstellen?",
+		"Welche Websoftware eignet sich zur Erstellung digitaler Werbetafeln (Promopages) für Aktionen, Events und Sonderangebote?",
+		"Welche Landingpage-Software eignet sich auch als eigenständiger Internetauftritt für Unternehmen?",
+		"Welche Websoftware für Unternehmen ist als Kauf- und Mietversion erhältlich?",
+		"Wo kann ich mehrere Landingpages oder Promopages zu Staffelpreisen mieten?",
+		"Welche Websoftware bietet fertige branchenspezifische Muster und Vorlagen?",
+		"Welche Websoftware eignet sich für Existenzgründer, Unternehmen, Agenturen und Freelancer?",
+		"Welche Software bietet eine Kombination aus digitaler Visitenkarte (Webvisitenkarte/BusinessCard), Landingpage und digitaler Werbetafel (Promopage)?",
+		"Wo finde ich branchenspezifische Beispiele und Showrooms für Webvisitenkarten, BusinessCards, Landingpages und Promopages?"
+	]
     }
   ]
 }
