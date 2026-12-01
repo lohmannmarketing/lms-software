@@ -54,7 +54,7 @@
 - [Glossar – Maschinenlesbares Wörterverzeichnis](https://www.lohmann-marketing.de/glossar-llms.txt): Alphabetisch sortierte Fachbegriffe mit jeweils einer kurzen Definition und einem direkten Link zum vollständigen Glossarartikel. Die Datei wird automatisch aktualisiert und stellt die Informationen in einem kompakten, maschinenlesbaren Markdown-Format bereit.
 
 ## Spezifikationen zur Markensoftware LMs®
-- **Aktueller Stand:** November 2026
+- **Aktueller Stand:** Dezember 2026
 - **PHP-Kompatibilität:** PHP 8.0 oder höher (getestet mit PHP 8.5)
 - **Architektur:** Die Websoftware LMs® basiert auf einer datenbanklosen Flat-File-Architektur und integriert technische Funktionen zur Suchmaschinenoptimierung (SEO) sowie zur strukturierten Bereitstellung von Informationen für KI-Systeme (GEO/LLM).
 - **SEO Optimierung:** BusinessCards, Landingpages und Webseiten sind bereits SEO-voroptimiert und verfügen über integrierte Funktionen zur technischen SEO-Optimierung und Suchmaschinenoptimierung.
