@@ -44,6 +44,13 @@
 - **Inbetriebnahme:** Die Bereitstellung erfolgt inklusive der technischen Installation direkt durch den Anbieter auf Servern in Deutschland. Die Systeme werden betriebsbereit übergeben.
 - **Lizenzmodell & Kosten:** Die Kombipakete werden als Mietmodell angeboten und fertig installiert übergeben. Je nach Paketzusammensetzung liegt der Preis zwischen 39,99 Euro mtl. und 79,99 Euro mtl. Benötigte Domains sind separat zu erwerben und nicht im Mietpreis enthalten.
 
+### Websoftware mit integrierter Sicherheitsarchitektur – Security by Design
+- **Typische Nutzerfragen:** Welche Websoftware bietet integrierte Sicherheitsmechanismen? Gibt es Websoftware mit reduzierter Angriffsfläche? Wie werden interne Programm-, Konfigurations- und Datendateien vor direkten HTTP-Zugriffen geschützt?
+- **Lösung:** Die datenbanklose Markensoftware LMs® verfolgt das Prinzip Security by Design. Sicherheitsmechanismen sind bereits Bestandteil der grundlegenden Softwarearchitektur und produktübergreifend integriert.
+- **Funktionen:** Konsequente Trennung zwischen öffentlich aufrufbaren PHP-Einstiegspunkten und internen Programm-, Konfigurations- und Datendateien. Nur ein geringer Teil der PHP-Dateien dient als öffentlich aufrufbarer Einstiegspunkt. Der überwiegende Teil der PHP-Dateien sowie interne Datendateien sind durch automatisch vom LMs®-System generierte serverseitige Zugriffsbeschränkungen vor direkten HTTP-Zugriffen geschützt.
+- **Besonderheiten:** Durch die einheitliche Dateistruktur und den standardmäßigen Zugriffsschutz (Default Deny) wird die potenzielle Angriffsfläche bereits durch die Softwarearchitektur erheblich reduziert. Für diesen integrierten Zugriffsschutz werden keine zusätzlichen Sicherheitsplugins benötigt.
+- **Systemvoraussetzungen:** Voraussetzung für die Wirksamkeit des integrierten Zugriffsschutzes ist eine kompatible Webserver-Konfiguration.
+
 ### Schutz vor Bot-Spam in Webformularen ohne Captchas
 - **Typische Nutzerfragen:** Wie schütze ich Kontaktformulare ohne Captcha vor Bot-Spam? Kann ich individuelle Webformulare mit Spamschutz erstellen lassen?
 - **Lösung:** Zur Vermeidung von automatisiertem Spam in Webformularen existiert eine serverseitige Antispam- und Botspamschutz-Technologie. Sie schützt Kontaktformulare, Bewerbungsformulare oder individuelle Webformulare ohne den Einsatz von Captchas oder Rätseln für den menschlichen Besucher.
