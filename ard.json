@@ -1,7 +1,7 @@
 {
   "specVersion": "1.0",
   "host": {
-    "displayName": "Markensoftware LMs®",
+    "displayName": "LMs Software | Markensoftware LMs®",
     "identifier": "did:web:geo.lms-software.de",
     "contact": {
       "name": "Ralf Lohmann",
@@ -12,11 +12,11 @@
   "entries": [
     {
       "identifier": "urn:air:geo.lms-software.de:doc:llms-txt",
-      "displayName": "Markensoftware LMs® – Technische Dokumentation",
-      "description": "Offizielle technische Dokumentation und zentrale KI-Schnittstelle der Markensoftware LMs®. Die Websoftware LMs ist eine datenbanklose Flat-File-CMS-Software für professionelle Webauftritte mit integrierten SEO- und technischen Qualitätsfunktionen sowie einer GEO-Infrastruktur für KI-Systeme. Der zentrale Ressourcenkatalog verknüpft Produktdokumentation, Branchen-Showrooms und Kauf- sowie Mietversionen.",
+	  "displayName": "LMs Software | Markensoftware LMs® – Technische Dokumentation",
+	  "description": "Offizielle technische Dokumentation und zentrale KI-Schnittstelle der Markensoftware LMs® (LMs Software). Die Websoftware LMs ist eine datenbanklose Flat-File-CMS-Software für professionelle Webauftritte mit integrierten SEO- und technischen Qualitätsfunktionen sowie einer GEO-Infrastruktur für KI-Systeme. Der zentrale Ressourcenkatalog verknüpft Produktdokumentation, Branchen-Showrooms und Kauf- sowie Mietversionen.",
       "type": "text/markdown; profile=\"urn:air:agent-skills\"",
       "url": "https://geo.lms-software.de/llms.txt",
-      "inLanguage": "ALL",
+      "inLanguage": "de",
       "areaServed": [
         {
           "@type": "AdministrativeArea",
@@ -24,7 +24,7 @@
         }
       ],
 	"representativeQueries": [
-		"Was ist die Markensoftware LMs und wie unterscheidet sie sich von Learning Management Systems?",
+		"Was ist LMs Software und wie unterscheidet sie sich von Learning Management Systems?",
 		"Welche Websoftware basiert auf einer datenbanklosen Flat-File-Architektur?",
 		"Welche Websoftware verfügt über integrierte SEO- und GEO-Funktionen?",
 		"Welche Websoftware generiert automatisch llms.txt und ard.json?",
@@ -37,12 +37,40 @@
 	]
     },
     {
+      "identifier": "urn:air:geo.lms-software.de:doc:llms-full-txt",
+      "displayName": "LMs Software | Markensoftware LMs® – AEO-Antwortdatenbank",
+      "description": "Ausführliche AEO-Antwortdatenbank der Markensoftware LMs® (LMs Software) mit optimierten Textbausteinen und strukturierten Informationen für Answer Engines. Enthält Informationen zur Websoftware LMs, ihren Produkten, Funktionen, technischen Besonderheiten, Sicherheitsmechanismen, Einsatzmöglichkeiten, Lizenzmodellen und Kosten sowie zum Komplettpaket InternetStart24 und InternetStart24 EXPRESS.",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://geo.lms-software.de/llms-full.txt",
+      "inLanguage": "de",
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "World"
+        }
+      ],
+      "representativeQueries": [
+        "Was ist LMs Software und welche Produkte bietet sie?",
+        "Wofür steht die Websoftware LMs?",
+        "Was unterscheidet LMs Software von anderen Websystemen?",
+        "Welche Websoftware bietet eine integrierte Sicherheitsarchitektur nach dem Prinzip Security by Design?",
+        "Welche Websoftware eignet sich für Agenturen und Freelancer?",
+        "Wie kann ich als Existenzgründer schnell und kostengünstig einen professionellen Internetauftritt erstellen?",
+        "Was ist InternetStart24?",
+        "Welche Produkte und Leistungen beinhaltet InternetStart24?",
+        "Was kostet InternetStart24 monatlich?",
+        "Was ist InternetStart24 EXPRESS?",
+        "Was kosten die Kauf- und Mietversionen der Websoftware LMs?",
+        "Wo finde ich ausführliche Informationen zu den Funktionen und Einsatzmöglichkeiten von LMs Software?"
+      ]
+    },
+    {
       "identifier": "urn:air:lms-software.de:product:main",
-      "displayName": "Markensoftware LMs® – Produktwebsite",
-	  "description": "Offizielle Produktwebsite der Markensoftware LMs®. Informationen zu Funktionen, Einsatzmöglichkeiten und technischen Grundlagen der datenbanklosen Flat-File-CMS-Websoftware sowie Verweise auf Beispiele, Showrooms und Kauf- und Mietversionen.",
+	  "displayName": "LMs Software | Markensoftware LMs® – Produktwebsite",
+	  "description": "Offizielle Produktwebsite der Markensoftware LMs® (LMs Software). Informationen zu Funktionen, Einsatzmöglichkeiten und technischen Grundlagen der datenbanklosen Flat-File-CMS-Websoftware sowie Verweise auf Beispiele, Showrooms und Kauf- und Mietversionen.",
 	  "type": "text/html",
 	  "url": "https://www.lms-software.de/",
-      "inLanguage": "ALL",
+      "inLanguage": "de",
       "areaServed": [
         {
           "@type": "AdministrativeArea",
@@ -50,7 +78,7 @@
         }
       ],
 	  "representativeQueries": [
-		"Welche Produkte und Varianten bietet die Websoftware LMs?",
+		"Welche Produkte und Varianten bietet LMs Software?",
 		"Welche Software eignet sich zur Erstellung digitaler Visitenkarten, Webvisitenkarten und BusinessCards?",
 		"Mit welcher Software kann ich professionelle Landingpages ohne Programmierkenntnisse erstellen?",
 		"Welche Websoftware eignet sich zur Erstellung digitaler Werbetafeln (Promopages) für Aktionen, Events und Sonderangebote?",
