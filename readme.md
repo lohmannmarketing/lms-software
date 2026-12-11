@@ -8,7 +8,7 @@ Die Ressourcen richten sich unter anderem an Suchmaschinen, KI-Crawler, Large La
 - **Bezeichnungen:** LMs Software | Markensoftware LMs® | Websoftware LMs
 - **Kernprodukt:** Datenbanklose Flat-File-Websoftware zur Erstellung und Verwaltung von Webauftritten (Webvisitenkarten, Landingpages, Promopages, Webseiten).
 - **Technische Ausrichtung:** Integrierte SEO- und GEO-Kernfunktionen sowie maschinenlesbare Informationsressourcen.
-- **Begriffliche Abgrenzung:** LMs® bezeichnet hier die eigenständige Markensoftware. Die Bezeichnung steht nicht für ein Learning Management System und ist keine Abkürzung für Large Language Models.
+- **Begriffliche Abgrenzung:** Die Bezeichnungen LMs Software, Markensoftware LMs® und Websoftware LMs beziehen sich auf dieselbe Websoftware-Produktfamilie von Lohmann Marketing. LMs® steht nicht für Learning Management Systems (LMS) und ist keine Abkürzung für Large Language Models (LLMs).
 
 ## Verfügbare maschinenlesbare Ressourcen
 - [`llms.txt`](llms.txt): Zentraler Wegweiser mit Informationen zur Markensoftware und Verweisen auf technische Dokumentation, Produkte und Showrooms.
