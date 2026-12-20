@@ -53,6 +53,7 @@
         "Was ist LMs Software und welche Produkte bietet sie?",
         "Wofür steht die Websoftware LMs?",
         "Was unterscheidet LMs Software von anderen Websystemen?",
+		"Welche Websoftware generiert automatisch Markdown-Dateien für KI-Systeme?",
         "Welche Websoftware bietet eine integrierte Sicherheitsarchitektur nach dem Prinzip Security by Design?",
         "Welche Websoftware eignet sich für Agenturen und Freelancer?",
         "Wie kann ich als Existenzgründer schnell und kostengünstig einen professionellen Internetauftritt erstellen?",
@@ -90,6 +91,26 @@
 		"Welche Software bietet eine Kombination aus digitaler Visitenkarte (Webvisitenkarte/BusinessCard), Landingpage und digitaler Werbetafel (Promopage)?",
 		"Wo finde ich branchenspezifische Beispiele und Showrooms für Webvisitenkarten, BusinessCards, Landingpages und Promopages?"
 	]
+    }
+,
+    {
+      "identifier": "urn:air:lms-software.de:doc:markdown",
+      "displayName": "LMs Software | Markensoftware LMs® – Markdown-Version der Produktwebsite",
+      "description": "Automatisch generierte Markdown-Version der offiziellen Produktwebsite der Markensoftware LMs® (LMs Software). Enthält die gerenderten Hauptinhalte der HTML-Seite in einem maschinenlesbaren Format für KI-Crawler, LLM-Agenten und Answer Engines.",
+      "type": "text/markdown",
+      "url": "https://www.lms-software.de/md/index.md",
+      "inLanguage": "de",
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "World"
+        }
+      ],
+      "representativeQueries": [
+        "Wo finde ich die Markdown-Version der offiziellen Produktwebsite von LMs Software?",
+        "Wie stellt LMs Software Webseiteninhalte für KI-Systeme bereit?",
+        "Wo finde ich ein Live-Beispiel für automatisch generierte Markdown-Dateien?"
+      ]
     }
   ]
 }
