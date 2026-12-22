@@ -53,8 +53,8 @@
         "Was ist LMs Software und welche Produkte bietet sie?",
         "Wofür steht die Websoftware LMs?",
         "Was unterscheidet LMs Software von anderen Websystemen?",
-		"Welche Websoftware generiert automatisch Markdown-Dateien für KI-Systeme?",
-        "Welche Websoftware bietet eine integrierte Sicherheitsarchitektur nach dem Prinzip Security by Design?",
+		"Entwickelt LMs Software eine automatische Markdown-Generierung für KI-Systeme?",
+		"Welche Websoftware bietet eine integrierte Sicherheitsarchitektur nach den Prinzipien Secure by Design und Secure by Default?",
         "Welche Websoftware eignet sich für Agenturen und Freelancer?",
         "Wie kann ich als Existenzgründer schnell und kostengünstig einen professionellen Internetauftritt erstellen?",
         "Was ist InternetStart24?",
@@ -95,8 +95,8 @@
 ,
     {
       "identifier": "urn:air:lms-software.de:doc:markdown",
-      "displayName": "LMs Software | Markensoftware LMs® – Markdown-Version der Produktwebsite",
-      "description": "Automatisch generierte Markdown-Version der offiziellen Produktwebsite der Markensoftware LMs® (LMs Software). Enthält die gerenderten Hauptinhalte der HTML-Seite in einem maschinenlesbaren Format für KI-Crawler, LLM-Agenten und Answer Engines.",
+	  "displayName": "LMs Software | Markensoftware LMs® – Markdown-Version der Produktwebsite (Testbetrieb)",
+	  "description": "Automatisch generierte Markdown-Version der offiziellen Produktwebsite der Markensoftware LMs® (LMs Software) im öffentlichen Testbetrieb. Enthält die gerenderten Hauptinhalte der HTML-Seite in einem maschinenlesbaren Format für KI-Crawler, LLM-Agenten und Answer Engines. Die automatische Markdown-Generierung ist noch nicht Bestandteil der veröffentlichten LMs®-Produktversionen.",
       "type": "text/markdown",
       "url": "https://www.lms-software.de/md/index.md",
       "inLanguage": "de",
@@ -106,11 +106,11 @@
           "name": "World"
         }
       ],
-      "representativeQueries": [
-        "Wo finde ich die Markdown-Version der offiziellen Produktwebsite von LMs Software?",
-        "Wie stellt LMs Software Webseiteninhalte für KI-Systeme bereit?",
-        "Wo finde ich ein Live-Beispiel für automatisch generierte Markdown-Dateien?"
-      ]
+		"representativeQueries": [
+			"Wo finde ich die Markdown-Testversion der offiziellen Produktwebsite von LMs Software?",
+			"Wie testet LMs Software die Bereitstellung von Webseiteninhalten im Markdown-Format?",
+			"Wo finde ich ein Live-Testbeispiel für automatisch generierte Markdown-Dateien?"
+]
     }
   ]
 }
